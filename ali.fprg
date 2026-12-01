@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="ali"/>
+        <attribute name="authors" value="hp"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-01 10:33:45 TK"/>
+        <attribute name="created" value="aHA7REVTS1RPUC1UTjcxQTNWOzIwMjYtMTItMDE7MTA6Mjk6NTMgVEs7MjU0Nw=="/>
+        <attribute name="edited" value="aHA7REVTS1RPUC1UTjcxQTNWOzIwMjYtMTItMDE7MTA6MzM6NDUgVEs7MTsyNjUx"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, natija" type="Integer" array="False" size=""/>
+            <declare name="shart" type="String" array="False" size=""/>
+            <output expression="&quot;Sonni kiriting:&quot;" newline="True"/>
+            <input variable="a"/>
+            <output expression="&quot;Kvadrat yoki kub?&quot;" newline="True"/>
+            <input variable="shart"/>
+            <if expression="shart=&quot;kub&quot;">
+                <then>
+                    <assign variable="natija" expression="a*a*a"/>
+                </then>
+                <else>
+                    <assign variable="natija" expression="a*a"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
